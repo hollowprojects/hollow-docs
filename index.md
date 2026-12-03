@@ -26,7 +26,7 @@ features:
     link: /wiki/planner
   - title: Projects
     details: A page per project, with its tasks and progress alongside.
-    link: /wiki/planner
+    link: /wiki/projects-and-areas
   - title: Local first
     details: Your data lives on your machine. Sign in only if you want sync.
     link: /wiki/sync-and-account

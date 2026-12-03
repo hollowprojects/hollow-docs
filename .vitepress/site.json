@@ -1,7 +1,7 @@
 {
   "base": "/hollow-docs/",
   "publicDownloads": false,
-  "version": "1.0.0-beta.66",
+  "version": "1.0.0-beta.604",
   "prerelease": true,
   "guide": [
     {
@@ -11,6 +11,10 @@
     {
       "text": "Getting started",
       "link": "/wiki/getting-started"
+    },
+    {
+      "text": "Beta testing Hollow",
+      "link": "/wiki/beta-testing"
     },
     {
       "text": "Workflows",
@@ -25,6 +29,10 @@
       "link": "/wiki/sidebar"
     },
     {
+      "text": "Home",
+      "link": "/wiki/home"
+    },
+    {
       "text": "The mobile app",
       "link": "/wiki/mobile"
     },
@@ -37,12 +45,36 @@
       "link": "/wiki/planner"
     },
     {
+      "text": "Tasks",
+      "link": "/wiki/tasks"
+    },
+    {
+      "text": "Schedule",
+      "link": "/wiki/schedule"
+    },
+    {
+      "text": "Routines and events",
+      "link": "/wiki/routines-and-events"
+    },
+    {
+      "text": "Projects and areas",
+      "link": "/wiki/projects-and-areas"
+    },
+    {
+      "text": "History",
+      "link": "/wiki/history"
+    },
+    {
       "text": "Capturing tasks",
       "link": "/wiki/capturing-tasks"
     },
     {
       "text": "Templates",
       "link": "/wiki/templates"
+    },
+    {
+      "text": "Note types and fields",
+      "link": "/wiki/note-types"
     },
     {
       "text": "Daily rhythm",
@@ -65,12 +97,12 @@
       "link": "/wiki/backup-and-data"
     },
     {
-      "text": "The activity log",
-      "link": "/wiki/activity-log"
+      "text": "Privacy and feedback",
+      "link": "/wiki/privacy-and-diagnostics"
     },
     {
-      "text": "Reporting a bug",
-      "link": "/wiki/reporting-bugs"
+      "text": "Reminders",
+      "link": "/wiki/reminders"
     },
     {
       "text": "Keyboard shortcuts",
@@ -78,6 +110,2130 @@
     }
   ],
   "releases": [
+    {
+      "text": "1.0.0-beta.604 — Read your notes like a wiki",
+      "link": "/releases/1.0.0-beta.604"
+    },
+    {
+      "text": "1.0.0-beta.603 — Undo stays put, and projects show what's in progress",
+      "link": "/releases/1.0.0-beta.603"
+    },
+    {
+      "text": "1.0.0-beta.602 — A tip the first time you open a screen",
+      "link": "/releases/1.0.0-beta.602"
+    },
+    {
+      "text": "1.0.0-beta.601 — Shorter guide pages that open with Start here",
+      "link": "/releases/1.0.0-beta.601"
+    },
+    {
+      "text": "1.0.0-beta.600 — Clearer empty screens",
+      "link": "/releases/1.0.0-beta.600"
+    },
+    {
+      "text": "1.0.0-beta.599 — Help for the screen you're on",
+      "link": "/releases/1.0.0-beta.599"
+    },
+    {
+      "text": "1.0.0-beta.598 — The task under its row uses rows too",
+      "link": "/releases/1.0.0-beta.598"
+    },
+    {
+      "text": "1.0.0-beta.597 — A task's fields as rows",
+      "link": "/releases/1.0.0-beta.597"
+    },
+    {
+      "text": "1.0.0-beta.596 — Nothing lost when you type straight after New",
+      "link": "/releases/1.0.0-beta.596"
+    },
+    {
+      "text": "1.0.0-beta.595 — The phone's unwritten journal day is the page too",
+      "link": "/releases/1.0.0-beta.595"
+    },
+    {
+      "text": "1.0.0-beta.594 — An easier time field",
+      "link": "/releases/1.0.0-beta.594"
+    },
+    {
+      "text": "1.0.0-beta.593 — Sidebar marks line up; the margin makes room",
+      "link": "/releases/1.0.0-beta.593"
+    },
+    {
+      "text": "1.0.0-beta.592 — Today is today",
+      "link": "/releases/1.0.0-beta.592"
+    },
+    {
+      "text": "1.0.0-beta.591 — An unwritten journal day is the page itself",
+      "link": "/releases/1.0.0-beta.591"
+    },
+    {
+      "text": "1.0.0-beta.590 — Task descriptions take a click anywhere",
+      "link": "/releases/1.0.0-beta.590"
+    },
+    {
+      "text": "1.0.0-beta.585 — The phone's small things",
+      "link": "/releases/1.0.0-beta.585"
+    },
+    {
+      "text": "1.0.0-beta.584 — History on the phone, the record first",
+      "link": "/releases/1.0.0-beta.584"
+    },
+    {
+      "text": "1.0.0-beta.583 — Home and the Journal on the phone, a day at a time",
+      "link": "/releases/1.0.0-beta.583"
+    },
+    {
+      "text": "1.0.0-beta.582 — Projects on the phone, as on the computer",
+      "link": "/releases/1.0.0-beta.582"
+    },
+    {
+      "text": "1.0.0-beta.581 — One way to edit a template",
+      "link": "/releases/1.0.0-beta.581"
+    },
+    {
+      "text": "1.0.0-beta.580 — Templates you can use from the list",
+      "link": "/releases/1.0.0-beta.580"
+    },
+    {
+      "text": "1.0.0-beta.579 — Undo from History, in its own words",
+      "link": "/releases/1.0.0-beta.579"
+    },
+    {
+      "text": "1.0.0-beta.578 — History, with the record first",
+      "link": "/releases/1.0.0-beta.578"
+    },
+    {
+      "text": "1.0.0-beta.577 — Project changes say so, and Move to area",
+      "link": "/releases/1.0.0-beta.577"
+    },
+    {
+      "text": "1.0.0-beta.576 — The Projects screen, with less above the list",
+      "link": "/releases/1.0.0-beta.576"
+    },
+    {
+      "text": "1.0.0-beta.575 — Milestones with dates, in place",
+      "link": "/releases/1.0.0-beta.575"
+    },
+    {
+      "text": "1.0.0-beta.574 — Where a note lives, and selecting notes",
+      "link": "/releases/1.0.0-beta.574"
+    },
+    {
+      "text": "1.0.0-beta.573 — All notes, with less above the list",
+      "link": "/releases/1.0.0-beta.573"
+    },
+    {
+      "text": "1.0.0-beta.572 — Tag a note in place, and every change says so",
+      "link": "/releases/1.0.0-beta.572"
+    },
+    {
+      "text": "1.0.0-beta.571 — Small fixes in Notes",
+      "link": "/releases/1.0.0-beta.571"
+    },
+    {
+      "text": "1.0.0-beta.570 — The journal's signs and words",
+      "link": "/releases/1.0.0-beta.570"
+    },
+    {
+      "text": "1.0.0-beta.569 — On this day",
+      "link": "/releases/1.0.0-beta.569"
+    },
+    {
+      "text": "1.0.0-beta.568 — One day at a time in the Journal",
+      "link": "/releases/1.0.0-beta.568"
+    },
+    {
+      "text": "1.0.0-beta.567 — The journal's margin, like Home",
+      "link": "/releases/1.0.0-beta.567"
+    },
+    {
+      "text": "1.0.0-beta.566 — The day, at half width",
+      "link": "/releases/1.0.0-beta.566"
+    },
+    {
+      "text": "1.0.0-beta.565 — Clearer words on Home",
+      "link": "/releases/1.0.0-beta.565"
+    },
+    {
+      "text": "1.0.0-beta.564 — Tick a day that's gone by",
+      "link": "/releases/1.0.0-beta.564"
+    },
+    {
+      "text": "1.0.0-beta.563 — Today's tasks on Home works like Tasks",
+      "link": "/releases/1.0.0-beta.563"
+    },
+    {
+      "text": "1.0.0-beta.562 — Safer Home editing",
+      "link": "/releases/1.0.0-beta.562"
+    },
+    {
+      "text": "1.0.0-beta.561 — Another day's journal from Home",
+      "link": "/releases/1.0.0-beta.561"
+    },
+    {
+      "text": "1.0.0-beta.560 — Home opens on today",
+      "link": "/releases/1.0.0-beta.560"
+    },
+    {
+      "text": "1.0.0-beta.559 — Schedule's small things",
+      "link": "/releases/1.0.0-beta.559"
+    },
+    {
+      "text": "1.0.0-beta.558 — Tick tasks on Schedule's grid",
+      "link": "/releases/1.0.0-beta.558"
+    },
+    {
+      "text": "1.0.0-beta.557 — Routines on one line in Schedule",
+      "link": "/releases/1.0.0-beta.557"
+    },
+    {
+      "text": "1.0.0-beta.556 — Plan and Deadline on Schedule",
+      "link": "/releases/1.0.0-beta.556"
+    },
+    {
+      "text": "1.0.0-beta.555 — Drag your events",
+      "link": "/releases/1.0.0-beta.555"
+    },
+    {
+      "text": "1.0.0-beta.554 — Schedule's header, like the others",
+      "link": "/releases/1.0.0-beta.554"
+    },
+    {
+      "text": "1.0.0-beta.553 — Keys for Schedule",
+      "link": "/releases/1.0.0-beta.553"
+    },
+    {
+      "text": "1.0.0-beta.552 — Month view fixed around clock changes",
+      "link": "/releases/1.0.0-beta.552"
+    },
+    {
+      "text": "1.0.0-beta.551 — Routines' header, and days still to come",
+      "link": "/releases/1.0.0-beta.551"
+    },
+    {
+      "text": "1.0.0-beta.550 — Every new routine asks for its name first",
+      "link": "/releases/1.0.0-beta.550"
+    },
+    {
+      "text": "1.0.0-beta.549 — Events opens on Today, with one Filter",
+      "link": "/releases/1.0.0-beta.549"
+    },
+    {
+      "text": "1.0.0-beta.548 — Project or area, everywhere",
+      "link": "/releases/1.0.0-beta.548"
+    },
+    {
+      "text": "1.0.0-beta.547 — Events and Routines by keyboard",
+      "link": "/releases/1.0.0-beta.547"
+    },
+    {
+      "text": "1.0.0-beta.546 — Dates in words, and quicker replanning",
+      "link": "/releases/1.0.0-beta.546"
+    },
+    {
+      "text": "1.0.0-beta.545 — Easier routine ticks",
+      "link": "/releases/1.0.0-beta.545"
+    },
+    {
+      "text": "1.0.0-beta.544 — A shorter header on Tasks",
+      "link": "/releases/1.0.0-beta.544"
+    },
+    {
+      "text": "1.0.0-beta.543 — Name a routine as you add it",
+      "link": "/releases/1.0.0-beta.543"
+    },
+    {
+      "text": "1.0.0-beta.542 — A day you type is when you'll do it",
+      "link": "/releases/1.0.0-beta.542"
+    },
+    {
+      "text": "1.0.0-beta.541 — Add an event in one line",
+      "link": "/releases/1.0.0-beta.541"
+    },
+    {
+      "text": "1.0.0-beta.540 — Clearer names in Tasks",
+      "link": "/releases/1.0.0-beta.540"
+    },
+    {
+      "text": "1.0.0-beta.539 — Leaner task rows",
+      "link": "/releases/1.0.0-beta.539"
+    },
+    {
+      "text": "1.0.0-beta.538 — Last month",
+      "link": "/releases/1.0.0-beta.538"
+    },
+    {
+      "text": "1.0.0-beta.537 — Your records",
+      "link": "/releases/1.0.0-beta.537"
+    },
+    {
+      "text": "1.0.0-beta.536 — This week, or this month",
+      "link": "/releases/1.0.0-beta.536"
+    },
+    {
+      "text": "1.0.0-beta.535 — The year on History",
+      "link": "/releases/1.0.0-beta.535"
+    },
+    {
+      "text": "1.0.0-beta.534 — Your year, a square a day",
+      "link": "/releases/1.0.0-beta.534"
+    },
+    {
+      "text": "1.0.0-beta.533 — Big changes sync ten times faster",
+      "link": "/releases/1.0.0-beta.533"
+    },
+    {
+      "text": "1.0.0-beta.532 — Two devices, two settings, both kept · Each date with its own time",
+      "link": "/releases/1.0.0-beta.532"
+    },
+    {
+      "text": "1.0.0-beta.531 — The rest of the fifth re-score · A better format row on the phone",
+      "link": "/releases/1.0.0-beta.531"
+    },
+    {
+      "text": "1.0.0-beta.530 — Recent says what a click undoes · A starting screen on the phone",
+      "link": "/releases/1.0.0-beta.530"
+    },
+    {
+      "text": "1.0.0-beta.529 — Batch 36: fewer dead ends · Getting started on the phone",
+      "link": "/releases/1.0.0-beta.529"
+    },
+    {
+      "text": "1.0.0-beta.528 — Four small fixes from the workflow tests · Dates that answer back",
+      "link": "/releases/1.0.0-beta.528"
+    },
+    {
+      "text": "1.0.0-beta.527 — Bring your notes in",
+      "link": "/releases/1.0.0-beta.527"
+    },
+    {
+      "text": "1.0.0-beta.526 — Starting screen fix",
+      "link": "/releases/1.0.0-beta.526"
+    },
+    {
+      "text": "1.0.0-beta.525 — Today's carried tasks, an empty journal page, a dictionary",
+      "link": "/releases/1.0.0-beta.525"
+    },
+    {
+      "text": "1.0.0-beta.524 — A starting screen",
+      "link": "/releases/1.0.0-beta.524"
+    },
+    {
+      "text": "1.0.0-beta.523 — First run, cleaned up",
+      "link": "/releases/1.0.0-beta.523"
+    },
+    {
+      "text": "1.0.0-beta.522 — Set up Hollow fixes",
+      "link": "/releases/1.0.0-beta.522"
+    },
+    {
+      "text": "1.0.0-beta.521 — Reminders in Set up Hollow",
+      "link": "/releases/1.0.0-beta.521"
+    },
+    {
+      "text": "1.0.0-beta.520 — Every time field follows your Time format",
+      "link": "/releases/1.0.0-beta.520"
+    },
+    {
+      "text": "1.0.0-beta.519 — A reminder you can find again, a template ready to rename",
+      "link": "/releases/1.0.0-beta.519"
+    },
+    {
+      "text": "1.0.0-beta.518 — Back to Tasks, setups by name, a template you can take back",
+      "link": "/releases/1.0.0-beta.518"
+    },
+    {
+      "text": "1.0.0-beta.517 — Time fields that follow your clock",
+      "link": "/releases/1.0.0-beta.517"
+    },
+    {
+      "text": "1.0.0-beta.516 — A plan that keeps its promise",
+      "link": "/releases/1.0.0-beta.516"
+    },
+    {
+      "text": "1.0.0-beta.515 — Keys and Undo that act on what you see",
+      "link": "/releases/1.0.0-beta.515"
+    },
+    {
+      "text": "1.0.0-beta.514 — Set up Hollow",
+      "link": "/releases/1.0.0-beta.514"
+    },
+    {
+      "text": "1.0.0-beta.513 — Paused projects and event days",
+      "link": "/releases/1.0.0-beta.513"
+    },
+    {
+      "text": "1.0.0-beta.512 — Reminders you can find",
+      "link": "/releases/1.0.0-beta.512"
+    },
+    {
+      "text": "1.0.0-beta.511 — An example project to look around in",
+      "link": "/releases/1.0.0-beta.511"
+    },
+    {
+      "text": "1.0.0-beta.510 — Keys that do what they say",
+      "link": "/releases/1.0.0-beta.510"
+    },
+    {
+      "text": "1.0.0-beta.509 — Getting started",
+      "link": "/releases/1.0.0-beta.509"
+    },
+    {
+      "text": "1.0.0-beta.508 — A move keeps what you meant",
+      "link": "/releases/1.0.0-beta.508"
+    },
+    {
+      "text": "1.0.0-beta.507 — A first run that offers a start",
+      "link": "/releases/1.0.0-beta.507"
+    },
+    {
+      "text": "1.0.0-beta.506 — Feedback keeps its promise",
+      "link": "/releases/1.0.0-beta.506"
+    },
+    {
+      "text": "1.0.0-beta.505 — Even edges",
+      "link": "/releases/1.0.0-beta.505"
+    },
+    {
+      "text": "1.0.0-beta.504 — Search finds your events",
+      "link": "/releases/1.0.0-beta.504"
+    },
+    {
+      "text": "1.0.0-beta.503 — Templates from what you already have",
+      "link": "/releases/1.0.0-beta.503"
+    },
+    {
+      "text": "1.0.0-beta.502 — Nothing left behind",
+      "link": "/releases/1.0.0-beta.502"
+    },
+    {
+      "text": "1.0.0-beta.501 — Planning answers back",
+      "link": "/releases/1.0.0-beta.501"
+    },
+    {
+      "text": "1.0.0-beta.500 — Undo that only undoes what you meant",
+      "link": "/releases/1.0.0-beta.500"
+    },
+    {
+      "text": "1.0.0-beta.499 — A way back from every link",
+      "link": "/releases/1.0.0-beta.499"
+    },
+    {
+      "text": "1.0.0-beta.498 — Lighter over a long day, on the phone too",
+      "link": "/releases/1.0.0-beta.498"
+    },
+    {
+      "text": "1.0.0-beta.497 — The journal keeps up with the clock",
+      "link": "/releases/1.0.0-beta.497"
+    },
+    {
+      "text": "1.0.0-beta.496 — Hollow stays light through a long day",
+      "link": "/releases/1.0.0-beta.496"
+    },
+    {
+      "text": "1.0.0-beta.495 — Hollow stays light when left open",
+      "link": "/releases/1.0.0-beta.495"
+    },
+    {
+      "text": "1.0.0-beta.494 — Send feedback from anywhere, and beta testers counted",
+      "link": "/releases/1.0.0-beta.494"
+    },
+    {
+      "text": "1.0.0-beta.493 — A softer typeface and a grouped sidebar",
+      "link": "/releases/1.0.0-beta.493"
+    },
+    {
+      "text": "1.0.0-beta.492 — A tidier top bar",
+      "link": "/releases/1.0.0-beta.492"
+    },
+    {
+      "text": "1.0.0-beta.491 — See a widget before you add it",
+      "link": "/releases/1.0.0-beta.491"
+    },
+    {
+      "text": "1.0.0-beta.490 — Tasks with no time fold to a count on Schedule",
+      "link": "/releases/1.0.0-beta.490"
+    },
+    {
+      "text": "1.0.0-beta.489 — Variables in every kind of template",
+      "link": "/releases/1.0.0-beta.489"
+    },
+    {
+      "text": "1.0.0-beta.488 — Sync keeps going while Hollow is minimised",
+      "link": "/releases/1.0.0-beta.488"
+    },
+    {
+      "text": "1.0.0-beta.487 — Small things from the phone test",
+      "link": "/releases/1.0.0-beta.487"
+    },
+    {
+      "text": "1.0.0-beta.486 — Easier first steps, plain dates, Plan and Deadline",
+      "link": "/releases/1.0.0-beta.486"
+    },
+    {
+      "text": "1.0.0-beta.485 — Phone fixes from the usability test",
+      "link": "/releases/1.0.0-beta.485"
+    },
+    {
+      "text": "1.0.0-beta.484 — Undo for delete, and templates in more places",
+      "link": "/releases/1.0.0-beta.484"
+    },
+    {
+      "text": "1.0.0-beta.483 — Fixes from the deep workflow pass",
+      "link": "/releases/1.0.0-beta.483"
+    },
+    {
+      "text": "1.0.0-beta.482 — Export everything keeps your notes' text",
+      "link": "/releases/1.0.0-beta.482"
+    },
+    {
+      "text": "1.0.0-beta.481 — Task titles in a narrow pane",
+      "link": "/releases/1.0.0-beta.481"
+    },
+    {
+      "text": "1.0.0-beta.480 — Help, sync and your account back at the foot of the sidebar",
+      "link": "/releases/1.0.0-beta.480"
+    },
+    {
+      "text": "1.0.0-beta.479 — One pair of back / forward arrows, a lined-up event template, and the rest of the new fields",
+      "link": "/releases/1.0.0-beta.479"
+    },
+    {
+      "text": "1.0.0-beta.478 — A top bar, softer fields, new template editors, a quieter toolbar, and more in an area",
+      "link": "/releases/1.0.0-beta.478"
+    },
+    {
+      "text": "1.0.0-beta.477 — Help in a tab, one task list header, and a note's own sync status",
+      "link": "/releases/1.0.0-beta.477"
+    },
+    {
+      "text": "1.0.0-beta.476 — Phone fixes from the iPhone review",
+      "link": "/releases/1.0.0-beta.476"
+    },
+    {
+      "text": "1.0.0-beta.475 — Swipe to indent on the phone",
+      "link": "/releases/1.0.0-beta.475"
+    },
+    {
+      "text": "1.0.0-beta.474 — Press and hold on the phone, and Edit for the drawer",
+      "link": "/releases/1.0.0-beta.474"
+    },
+    {
+      "text": "1.0.0-beta.473 — Selections that hold, and Copy as Markdown",
+      "link": "/releases/1.0.0-beta.473"
+    },
+    {
+      "text": "1.0.0-beta.472 — A new tab under your thumb, and Home's date in full",
+      "link": "/releases/1.0.0-beta.472"
+    },
+    {
+      "text": "1.0.0-beta.471 — A note on a routine's day",
+      "link": "/releases/1.0.0-beta.471"
+    },
+    {
+      "text": "1.0.0-beta.470 — A capture line on Home",
+      "link": "/releases/1.0.0-beta.470"
+    },
+    {
+      "text": "1.0.0-beta.469 — Events read the line",
+      "link": "/releases/1.0.0-beta.469"
+    },
+    {
+      "text": "1.0.0-beta.468 — One capture sheet on the phone",
+      "link": "/releases/1.0.0-beta.468"
+    },
+    {
+      "text": "1.0.0-beta.467 — Jot a line into today's journal",
+      "link": "/releases/1.0.0-beta.467"
+    },
+    {
+      "text": "1.0.0-beta.466 — One rule for where a task lands",
+      "link": "/releases/1.0.0-beta.466"
+    },
+    {
+      "text": "1.0.0-beta.465 — The extras step aside",
+      "link": "/releases/1.0.0-beta.465"
+    },
+    {
+      "text": "1.0.0-beta.464 — Start typing straight away",
+      "link": "/releases/1.0.0-beta.464"
+    },
+    {
+      "text": "1.0.0-beta.463 — One task list on the phone",
+      "link": "/releases/1.0.0-beta.463"
+    },
+    {
+      "text": "1.0.0-beta.462 — The app icon gets its seams",
+      "link": "/releases/1.0.0-beta.462"
+    },
+    {
+      "text": "1.0.0-beta.461 — A project's tasks on the phone look like Tasks",
+      "link": "/releases/1.0.0-beta.461"
+    },
+    {
+      "text": "1.0.0-beta.460 — A project's tasks on the phone have their menu",
+      "link": "/releases/1.0.0-beta.460"
+    },
+    {
+      "text": "1.0.0-beta.459 — An area's Routines and Notes can include its projects",
+      "link": "/releases/1.0.0-beta.459"
+    },
+    {
+      "text": "1.0.0-beta.458 — A tag page's tasks have the task menu",
+      "link": "/releases/1.0.0-beta.458"
+    },
+    {
+      "text": "1.0.0-beta.457 — A journal page's day on the phone is the computer's",
+      "link": "/releases/1.0.0-beta.457"
+    },
+    {
+      "text": "1.0.0-beta.456 — The task menu on the phone, and Undo in the row",
+      "link": "/releases/1.0.0-beta.456"
+    },
+    {
+      "text": "1.0.0-beta.455 — A routine's menu on the phone",
+      "link": "/releases/1.0.0-beta.455"
+    },
+    {
+      "text": "1.0.0-beta.454 — A note's tasks are the same on every device",
+      "link": "/releases/1.0.0-beta.454"
+    },
+    {
+      "text": "1.0.0-beta.453 — The same menu on every note and project",
+      "link": "/releases/1.0.0-beta.453"
+    },
+    {
+      "text": "1.0.0-beta.452 — Remind me from a routine's menu",
+      "link": "/releases/1.0.0-beta.452"
+    },
+    {
+      "text": "1.0.0-beta.451 — A reminder to write your journal",
+      "link": "/releases/1.0.0-beta.451"
+    },
+    {
+      "text": "1.0.0-beta.450 — New tabs and Search on the phone",
+      "link": "/releases/1.0.0-beta.450"
+    },
+    {
+      "text": "1.0.0-beta.449 — Skip a routine from Home",
+      "link": "/releases/1.0.0-beta.449"
+    },
+    {
+      "text": "1.0.0-beta.448 — A project's notes on the phone look like All notes",
+      "link": "/releases/1.0.0-beta.448"
+    },
+    {
+      "text": "1.0.0-beta.447 — Changes from your other devices show up right away",
+      "link": "/releases/1.0.0-beta.447"
+    },
+    {
+      "text": "1.0.0-beta.446 — A new app icon and logo",
+      "link": "/releases/1.0.0-beta.446"
+    },
+    {
+      "text": "1.0.0-beta.445 — One Journal header; the phone's Home is the cards",
+      "link": "/releases/1.0.0-beta.445"
+    },
+    {
+      "text": "1.0.0-beta.444 — A project's notes read like All notes",
+      "link": "/releases/1.0.0-beta.444"
+    },
+    {
+      "text": "1.0.0-beta.443 — Journal is its own view again",
+      "link": "/releases/1.0.0-beta.443"
+    },
+    {
+      "text": "1.0.0-beta.442 — Details open below in a split",
+      "link": "/releases/1.0.0-beta.442"
+    },
+    {
+      "text": "1.0.0-beta.441 — Turn off the project ring",
+      "link": "/releases/1.0.0-beta.441"
+    },
+    {
+      "text": "1.0.0-beta.440 — Icon and colour from the menu",
+      "link": "/releases/1.0.0-beta.440"
+    },
+    {
+      "text": "1.0.0-beta.439 — Pinned notes with the same name",
+      "link": "/releases/1.0.0-beta.439"
+    },
+    {
+      "text": "1.0.0-beta.438 — One highlighted note in the sidebar",
+      "link": "/releases/1.0.0-beta.438"
+    },
+    {
+      "text": "1.0.0-beta.437 — Icons for projects and areas",
+      "link": "/releases/1.0.0-beta.437"
+    },
+    {
+      "text": "1.0.0-beta.436 — Events remind you",
+      "link": "/releases/1.0.0-beta.436"
+    },
+    {
+      "text": "1.0.0-beta.435 — Reminders on the phone",
+      "link": "/releases/1.0.0-beta.435"
+    },
+    {
+      "text": "1.0.0-beta.434 — Tasks can remind you",
+      "link": "/releases/1.0.0-beta.434"
+    },
+    {
+      "text": "1.0.0-beta.433 — Routines can remind you",
+      "link": "/releases/1.0.0-beta.433"
+    },
+    {
+      "text": "1.0.0-beta.431 — Measured routines you can read: a chart, a range, a target",
+      "link": "/releases/1.0.0-beta.431"
+    },
+    {
+      "text": "1.0.0-beta.430 — A project's notes as a table, and filters you can see",
+      "link": "/releases/1.0.0-beta.430"
+    },
+    {
+      "text": "1.0.0-beta.429 — Up next is now and next today, Next up is Next tasks",
+      "link": "/releases/1.0.0-beta.429"
+    },
+    {
+      "text": "1.0.0-beta.428 — Short items in the Schedule you can read, and an Hour height",
+      "link": "/releases/1.0.0-beta.428"
+    },
+    {
+      "text": "1.0.0-beta.427 — Long task titles wrap, menus follow dark themes, Home fits a narrow pane",
+      "link": "/releases/1.0.0-beta.427"
+    },
+    {
+      "text": "1.0.0-beta.426 — Narrow down the Events tab",
+      "link": "/releases/1.0.0-beta.426"
+    },
+    {
+      "text": "1.0.0-beta.425 — The phone's format row is back over the keyboard",
+      "link": "/releases/1.0.0-beta.425"
+    },
+    {
+      "text": "1.0.0-beta.424 — Steps three levels deep, and folding",
+      "link": "/releases/1.0.0-beta.424"
+    },
+    {
+      "text": "1.0.0-beta.423 — Routines and events open under their row",
+      "link": "/releases/1.0.0-beta.423"
+    },
+    {
+      "text": "1.0.0-beta.422 — More templates, all built in",
+      "link": "/releases/1.0.0-beta.422"
+    },
+    {
+      "text": "1.0.0-beta.421 — Delete any template, and put Hollow's back",
+      "link": "/releases/1.0.0-beta.421"
+    },
+    {
+      "text": "1.0.0-beta.420 — Areas, named where they apply",
+      "link": "/releases/1.0.0-beta.420"
+    },
+    {
+      "text": "1.0.0-beta.419 — A task's notes stay still while you type",
+      "link": "/releases/1.0.0-beta.419"
+    },
+    {
+      "text": "1.0.0-beta.418 — The phone's drawer opens from its button again",
+      "link": "/releases/1.0.0-beta.418"
+    },
+    {
+      "text": "1.0.0-beta.417 — The workspace's name; right-click on Home",
+      "link": "/releases/1.0.0-beta.417"
+    },
+    {
+      "text": "1.0.0-beta.416 — The phone: add from Tasks, New that follows the screen",
+      "link": "/releases/1.0.0-beta.416"
+    },
+    {
+      "text": "1.0.0-beta.415 — All notes at half width; note types; the day in a split",
+      "link": "/releases/1.0.0-beta.415"
+    },
+    {
+      "text": "1.0.0-beta.414 — A task's menu in a better order; the tick box by keyboard",
+      "link": "/releases/1.0.0-beta.414"
+    },
+    {
+      "text": "1.0.0-beta.413 — A task's menu from the keyboard",
+      "link": "/releases/1.0.0-beta.413"
+    },
+    {
+      "text": "1.0.0-beta.412 — Palettes, retuned",
+      "link": "/releases/1.0.0-beta.412"
+    },
+    {
+      "text": "1.0.0-beta.411 — Big libraries stay on one screen; note links",
+      "link": "/releases/1.0.0-beta.411"
+    },
+    {
+      "text": "1.0.0-beta.410 — Find a setting by name; one title in detail",
+      "link": "/releases/1.0.0-beta.410"
+    },
+    {
+      "text": "1.0.0-beta.409 — Menus by keyboard, right-click in more places",
+      "link": "/releases/1.0.0-beta.409"
+    },
+    {
+      "text": "1.0.0-beta.408 — The phone's drawer follows your finger",
+      "link": "/releases/1.0.0-beta.408"
+    },
+    {
+      "text": "1.0.0-beta.407 — One task list, the details you choose",
+      "link": "/releases/1.0.0-beta.407"
+    },
+    {
+      "text": "1.0.0-beta.406 — The phone's Undo, readable again",
+      "link": "/releases/1.0.0-beta.406"
+    },
+    {
+      "text": "1.0.0-beta.405 — Text you can read in the accent colour",
+      "link": "/releases/1.0.0-beta.405"
+    },
+    {
+      "text": "1.0.0-beta.404 — Confirm by keyboard; phone tasks are planned",
+      "link": "/releases/1.0.0-beta.404"
+    },
+    {
+      "text": "1.0.0-beta.403 — Schedule and To plan on the weekend",
+      "link": "/releases/1.0.0-beta.403"
+    },
+    {
+      "text": "1.0.0-beta.402 — One quiet line for messages",
+      "link": "/releases/1.0.0-beta.402"
+    },
+    {
+      "text": "1.0.0-beta.401 — Undo where it happened",
+      "link": "/releases/1.0.0-beta.401"
+    },
+    {
+      "text": "1.0.0-beta.400 — Fewer messages",
+      "link": "/releases/1.0.0-beta.400"
+    },
+    {
+      "text": "1.0.0-beta.399 — Home's bar stays put",
+      "link": "/releases/1.0.0-beta.399"
+    },
+    {
+      "text": "1.0.0-beta.398 — Detailed opens in place, and the phone's swipe",
+      "link": "/releases/1.0.0-beta.398"
+    },
+    {
+      "text": "1.0.0-beta.397 — Nothing lost on close",
+      "link": "/releases/1.0.0-beta.397"
+    },
+    {
+      "text": "1.0.0-beta.396 — Fill in a note's fields",
+      "link": "/releases/1.0.0-beta.396"
+    },
+    {
+      "text": "1.0.0-beta.395 — Note types: templates with fields",
+      "link": "/releases/1.0.0-beta.395"
+    },
+    {
+      "text": "1.0.0-beta.394 — Pictures from pasted pages, and files in your export",
+      "link": "/releases/1.0.0-beta.394"
+    },
+    {
+      "text": "1.0.0-beta.393 — Images and files on all your devices",
+      "link": "/releases/1.0.0-beta.393"
+    },
+    {
+      "text": "1.0.0-beta.392 — Images and files in notes",
+      "link": "/releases/1.0.0-beta.392"
+    },
+    {
+      "text": "1.0.0-beta.391 — Groundwork for images in notes",
+      "link": "/releases/1.0.0-beta.391"
+    },
+    {
+      "text": "1.0.0-beta.390 — Links in a task's description",
+      "link": "/releases/1.0.0-beta.390"
+    },
+    {
+      "text": "1.0.0-beta.389 — A tag's page takes in the tags under it",
+      "link": "/releases/1.0.0-beta.389"
+    },
+    {
+      "text": "1.0.0-beta.388 — Renaming a project from the sidebar renames its page",
+      "link": "/releases/1.0.0-beta.388"
+    },
+    {
+      "text": "1.0.0-beta.387 — Excerpts skip a note's fields block",
+      "link": "/releases/1.0.0-beta.387"
+    },
+    {
+      "text": "1.0.0-beta.386 — Quick capture from any app",
+      "link": "/releases/1.0.0-beta.386"
+    },
+    {
+      "text": "1.0.0-beta.385 — A task's description writes like a note",
+      "link": "/releases/1.0.0-beta.385"
+    },
+    {
+      "text": "1.0.0-beta.384 — A note's fields block from other apps is kept",
+      "link": "/releases/1.0.0-beta.384"
+    },
+    {
+      "text": "1.0.0-beta.383 — Images in a note are kept when it's saved",
+      "link": "/releases/1.0.0-beta.383"
+    },
+    {
+      "text": "1.0.0-beta.382 — Routines three ways: Week grid, Today, Tracker",
+      "link": "/releases/1.0.0-beta.382"
+    },
+    {
+      "text": "1.0.0-beta.381 — Undo after a tick, wherever you tick",
+      "link": "/releases/1.0.0-beta.381"
+    },
+    {
+      "text": "1.0.0-beta.380 — Renaming a project keeps the links to its page",
+      "link": "/releases/1.0.0-beta.380"
+    },
+    {
+      "text": "1.0.0-beta.379 — Tags inside tags",
+      "link": "/releases/1.0.0-beta.379"
+    },
+    {
+      "text": "1.0.0-beta.378 — Mentioned in: link the notes that name this one",
+      "link": "/releases/1.0.0-beta.378"
+    },
+    {
+      "text": "1.0.0-beta.377 — Projects in areas, and days on the phone's Home",
+      "link": "/releases/1.0.0-beta.377"
+    },
+    {
+      "text": "1.0.0-beta.376 — The phone keeps a log and reports its errors too",
+      "link": "/releases/1.0.0-beta.376"
+    },
+    {
+      "text": "1.0.0-beta.375 — Home for any day",
+      "link": "/releases/1.0.0-beta.375"
+    },
+    {
+      "text": "1.0.0-beta.374 — Crash and error reports, with your consent",
+      "link": "/releases/1.0.0-beta.374"
+    },
+    {
+      "text": "1.0.0-beta.373 — Tables, quotes and code in your theme's colours",
+      "link": "/releases/1.0.0-beta.373"
+    },
+    {
+      "text": "1.0.0-beta.372 — One sidebar scrollbar, open arrows, hidden templates, Open on Home",
+      "link": "/releases/1.0.0-beta.372"
+    },
+    {
+      "text": "1.0.0-beta.371 — Modes",
+      "link": "/releases/1.0.0-beta.371"
+    },
+    {
+      "text": "1.0.0-beta.370 — Find and replace in a note",
+      "link": "/releases/1.0.0-beta.370"
+    },
+    {
+      "text": "1.0.0-beta.369 — A word count, if you want one",
+      "link": "/releases/1.0.0-beta.369"
+    },
+    {
+      "text": "1.0.0-beta.368 — Quick capture shows what it read",
+      "link": "/releases/1.0.0-beta.368"
+    },
+    {
+      "text": "1.0.0-beta.367 — Dates and times in words after @",
+      "link": "/releases/1.0.0-beta.367"
+    },
+    {
+      "text": "1.0.0-beta.366 — Undo when you tick a task",
+      "link": "/releases/1.0.0-beta.366"
+    },
+    {
+      "text": "1.0.0-beta.365 — Contents everywhere, a quieter Focus on Home",
+      "link": "/releases/1.0.0-beta.365"
+    },
+    {
+      "text": "1.0.0-beta.364 — Projects and Areas",
+      "link": "/releases/1.0.0-beta.364"
+    },
+    {
+      "text": "1.0.0-beta.363 — Renaming a note keeps the links to it",
+      "link": "/releases/1.0.0-beta.363"
+    },
+    {
+      "text": "1.0.0-beta.362 — Privacy settings, and no bug button",
+      "link": "/releases/1.0.0-beta.362"
+    },
+    {
+      "text": "1.0.0-beta.361 — Routines get the Tasks header",
+      "link": "/releases/1.0.0-beta.361"
+    },
+    {
+      "text": "1.0.0-beta.360 — Smaller notes in sync",
+      "link": "/releases/1.0.0-beta.360"
+    },
+    {
+      "text": "1.0.0-beta.359 — Export from the phone, and several notes at once",
+      "link": "/releases/1.0.0-beta.359"
+    },
+    {
+      "text": "1.0.0-beta.358 — Export everything",
+      "link": "/releases/1.0.0-beta.358"
+    },
+    {
+      "text": "1.0.0-beta.357 — Edit a task where it is",
+      "link": "/releases/1.0.0-beta.357"
+    },
+    {
+      "text": "1.0.0-beta.356 — Quick capture files things where they belong",
+      "link": "/releases/1.0.0-beta.356"
+    },
+    {
+      "text": "1.0.0-beta.355 — Small fixes from the phone",
+      "link": "/releases/1.0.0-beta.355"
+    },
+    {
+      "text": "1.0.0-beta.354 — The phone picks sync back up",
+      "link": "/releases/1.0.0-beta.354"
+    },
+    {
+      "text": "1.0.0-beta.353 — Up next on the phone's Home",
+      "link": "/releases/1.0.0-beta.353"
+    },
+    {
+      "text": "1.0.0-beta.352 — Home's cards on the phone, and the dark theme",
+      "link": "/releases/1.0.0-beta.352"
+    },
+    {
+      "text": "1.0.0-beta.351 — a calmer top to Home on the phone",
+      "link": "/releases/1.0.0-beta.351"
+    },
+    {
+      "text": "1.0.0-beta.350 — Back and Forward on the phone",
+      "link": "/releases/1.0.0-beta.350"
+    },
+    {
+      "text": "1.0.0-beta.349 — A note's details in a sheet",
+      "link": "/releases/1.0.0-beta.349"
+    },
+    {
+      "text": "1.0.0-beta.348 — Tasks on the phone, a day at a time",
+      "link": "/releases/1.0.0-beta.348"
+    },
+    {
+      "text": "1.0.0-beta.347 — a lighter Tasks on the phone",
+      "link": "/releases/1.0.0-beta.347"
+    },
+    {
+      "text": "1.0.0-beta.346 — pick a day from the month; swipe through days",
+      "link": "/releases/1.0.0-beta.346"
+    },
+    {
+      "text": "1.0.0-beta.345 — a calmer Schedule on the phone",
+      "link": "/releases/1.0.0-beta.345"
+    },
+    {
+      "text": "1.0.0-beta.344 — Threads, and a tidier sidebar",
+      "link": "/releases/1.0.0-beta.344"
+    },
+    {
+      "text": "1.0.0-beta.343 — Mac window buttons",
+      "link": "/releases/1.0.0-beta.343"
+    },
+    {
+      "text": "1.0.0-beta.342 — A roomier Month widget",
+      "link": "/releases/1.0.0-beta.342"
+    },
+    {
+      "text": "1.0.0-beta.341 — A quieter developer console, and Reset vault in dev",
+      "link": "/releases/1.0.0-beta.341"
+    },
+    {
+      "text": "1.0.0-beta.340 — Four new sidebar widgets",
+      "link": "/releases/1.0.0-beta.340"
+    },
+    {
+      "text": "1.0.0-beta.339 — Templates says what it means",
+      "link": "/releases/1.0.0-beta.339"
+    },
+    {
+      "text": "1.0.0-beta.338 — Sturdier notes: six editor fixes",
+      "link": "/releases/1.0.0-beta.338"
+    },
+    {
+      "text": "1.0.0-beta.337 — Filter your events by when",
+      "link": "/releases/1.0.0-beta.337"
+    },
+    {
+      "text": "1.0.0-beta.336 — A template fills in a new event; it never changes the template",
+      "link": "/releases/1.0.0-beta.336"
+    },
+    {
+      "text": "1.0.0-beta.335 — A tidier command palette",
+      "link": "/releases/1.0.0-beta.335"
+    },
+    {
+      "text": "1.0.0-beta.334 — Projects by name, and Tasks · Today lists tasks only",
+      "link": "/releases/1.0.0-beta.334"
+    },
+    {
+      "text": "1.0.0-beta.333 — Less to sync: the old activity log is retired",
+      "link": "/releases/1.0.0-beta.333"
+    },
+    {
+      "text": "1.0.0-beta.332 — Ready for smaller note uploads",
+      "link": "/releases/1.0.0-beta.332"
+    },
+    {
+      "text": "1.0.0-beta.331 — Calmer retries when sync fails",
+      "link": "/releases/1.0.0-beta.331"
+    },
+    {
+      "text": "1.0.0-beta.330 — Lighter uploads",
+      "link": "/releases/1.0.0-beta.330"
+    },
+    {
+      "text": "1.0.0-beta.329 — Upload counters",
+      "link": "/releases/1.0.0-beta.329"
+    },
+    {
+      "text": "1.0.0-beta.328 — Tables you can read",
+      "link": "/releases/1.0.0-beta.328"
+    },
+    {
+      "text": "1.0.0-beta.327 — Pick a template where you make things",
+      "link": "/releases/1.0.0-beta.327"
+    },
+    {
+      "text": "1.0.0-beta.326 — Change the templates that come with Hollow",
+      "link": "/releases/1.0.0-beta.326"
+    },
+    {
+      "text": "1.0.0-beta.325 — Name the event you make from a template",
+      "link": "/releases/1.0.0-beta.325"
+    },
+    {
+      "text": "1.0.0-beta.324 — A project's history is one link, not a tab",
+      "link": "/releases/1.0.0-beta.324"
+    },
+    {
+      "text": "1.0.0-beta.323 — A large paste stays put",
+      "link": "/releases/1.0.0-beta.323"
+    },
+    {
+      "text": "1.0.0-beta.322 — The workspace switcher moves to the foot of the sidebar",
+      "link": "/releases/1.0.0-beta.322"
+    },
+    {
+      "text": "1.0.0-beta.321 — Fold your less-used views",
+      "link": "/releases/1.0.0-beta.321"
+    },
+    {
+      "text": "1.0.0-beta.320 — Drag views in Edit sidebar",
+      "link": "/releases/1.0.0-beta.320"
+    },
+    {
+      "text": "1.0.0-beta.319 — A tidier default sidebar",
+      "link": "/releases/1.0.0-beta.319"
+    },
+    {
+      "text": "1.0.0-beta.318 — A quieter margin",
+      "link": "/releases/1.0.0-beta.318"
+    },
+    {
+      "text": "1.0.0-beta.317 — Events, Tasks and Routines on Home",
+      "link": "/releases/1.0.0-beta.317"
+    },
+    {
+      "text": "1.0.0-beta.316 — Margin rows on one line",
+      "link": "/releases/1.0.0-beta.316"
+    },
+    {
+      "text": "1.0.0-beta.315 — Sharper checkboxes in notes",
+      "link": "/releases/1.0.0-beta.315"
+    },
+    {
+      "text": "1.0.0-beta.314 — Capitalized sentences",
+      "link": "/releases/1.0.0-beta.314"
+    },
+    {
+      "text": "1.0.0-beta.313 — A quieter journal date row",
+      "link": "/releases/1.0.0-beta.313"
+    },
+    {
+      "text": "1.0.0-beta.312 — Sign off is gone",
+      "link": "/releases/1.0.0-beta.312"
+    },
+    {
+      "text": "1.0.0-beta.311 — Tasks lists only tasks",
+      "link": "/releases/1.0.0-beta.311"
+    },
+    {
+      "text": "1.0.0-beta.310 — Pinned and Recent line up",
+      "link": "/releases/1.0.0-beta.310"
+    },
+    {
+      "text": "1.0.0-beta.309 — Steps over time",
+      "link": "/releases/1.0.0-beta.309"
+    },
+    {
+      "text": "1.0.0-beta.308 — The log sheet",
+      "link": "/releases/1.0.0-beta.308"
+    },
+    {
+      "text": "1.0.0-beta.307 — Routine steps can take a number, sets or a note",
+      "link": "/releases/1.0.0-beta.307"
+    },
+    {
+      "text": "1.0.0-beta.306 — Notifications settings",
+      "link": "/releases/1.0.0-beta.306"
+    },
+    {
+      "text": "1.0.0-beta.305 — Select several notes in All notes",
+      "link": "/releases/1.0.0-beta.305"
+    },
+    {
+      "text": "1.0.0-beta.304 — Home writes and reviews, and shows the week ahead",
+      "link": "/releases/1.0.0-beta.304"
+    },
+    {
+      "text": "1.0.0-beta.303 — Event templates",
+      "link": "/releases/1.0.0-beta.303"
+    },
+    {
+      "text": "1.0.0-beta.302 — A routine at a time of day",
+      "link": "/releases/1.0.0-beta.302"
+    },
+    {
+      "text": "1.0.0-beta.301 — A routine opens on Edit or Progress",
+      "link": "/releases/1.0.0-beta.301"
+    },
+    {
+      "text": "1.0.0-beta.300 — Groups in the sidebar's views",
+      "link": "/releases/1.0.0-beta.300"
+    },
+    {
+      "text": "1.0.0-beta.299 — Selecting several notes, made visible",
+      "link": "/releases/1.0.0-beta.299"
+    },
+    {
+      "text": "1.0.0-beta.298 — A measured routine shows its value",
+      "link": "/releases/1.0.0-beta.298"
+    },
+    {
+      "text": "1.0.0-beta.297 — Quieter toasts",
+      "link": "/releases/1.0.0-beta.297"
+    },
+    {
+      "text": "1.0.0-beta.296 — One notes screen on the phone",
+      "link": "/releases/1.0.0-beta.296"
+    },
+    {
+      "text": "1.0.0-beta.295 — Small fixes on the phone",
+      "link": "/releases/1.0.0-beta.295"
+    },
+    {
+      "text": "1.0.0-beta.294 — One place for your notes",
+      "link": "/releases/1.0.0-beta.294"
+    },
+    {
+      "text": "1.0.0-beta.293 — Overview moves to Home",
+      "link": "/releases/1.0.0-beta.293"
+    },
+    {
+      "text": "1.0.0-beta.292 — Events live in the phone's Schedule",
+      "link": "/releases/1.0.0-beta.292"
+    },
+    {
+      "text": "1.0.0-beta.291 — The phone's journal gets a date row",
+      "link": "/releases/1.0.0-beta.291"
+    },
+    {
+      "text": "1.0.0-beta.290 — A project's history on the phone",
+      "link": "/releases/1.0.0-beta.290"
+    },
+    {
+      "text": "1.0.0-beta.289 — Projects on the phone",
+      "link": "/releases/1.0.0-beta.289"
+    },
+    {
+      "text": "1.0.0-beta.288 — One project menu",
+      "link": "/releases/1.0.0-beta.288"
+    },
+    {
+      "text": "1.0.0-beta.287 — A project's Activity is History",
+      "link": "/releases/1.0.0-beta.287"
+    },
+    {
+      "text": "1.0.0-beta.286 — Plan the week from Schedule",
+      "link": "/releases/1.0.0-beta.286"
+    },
+    {
+      "text": "1.0.0-beta.285 — The phone's header after a reload",
+      "link": "/releases/1.0.0-beta.285"
+    },
+    {
+      "text": "1.0.0-beta.284 — All projects in the sidebar's Projects section",
+      "link": "/releases/1.0.0-beta.284"
+    },
+    {
+      "text": "1.0.0-beta.283 — Tag pages you can act on",
+      "link": "/releases/1.0.0-beta.283"
+    },
+    {
+      "text": "1.0.0-beta.282 — More from the Templates screen",
+      "link": "/releases/1.0.0-beta.282"
+    },
+    {
+      "text": "1.0.0-beta.281 — From the journal to History and Schedule",
+      "link": "/releases/1.0.0-beta.281"
+    },
+    {
+      "text": "1.0.0-beta.280 — A project's history adds up",
+      "link": "/releases/1.0.0-beta.280"
+    },
+    {
+      "text": "1.0.0-beta.279 — Add a task from Home",
+      "link": "/releases/1.0.0-beta.279"
+    },
+    {
+      "text": "1.0.0-beta.278 — One order for Pinned",
+      "link": "/releases/1.0.0-beta.278"
+    },
+    {
+      "text": "1.0.0-beta.277 — Tasks filters tidy-up",
+      "link": "/releases/1.0.0-beta.277"
+    },
+    {
+      "text": "1.0.0-beta.276 — A calmer Tasks header",
+      "link": "/releases/1.0.0-beta.276"
+    },
+    {
+      "text": "1.0.0-beta.275 — A phone note looks like the computer's",
+      "link": "/releases/1.0.0-beta.275"
+    },
+    {
+      "text": "1.0.0-beta.274 — Routines on the phone",
+      "link": "/releases/1.0.0-beta.274"
+    },
+    {
+      "text": "1.0.0-beta.273 — Phone History in full, a tidier writing bar, Help in the drawer",
+      "link": "/releases/1.0.0-beta.273"
+    },
+    {
+      "text": "1.0.0-beta.272 — Phone Tasks gets the When chips and search",
+      "link": "/releases/1.0.0-beta.272"
+    },
+    {
+      "text": "1.0.0-beta.271 — On the phone, a task opens where you are",
+      "link": "/releases/1.0.0-beta.271"
+    },
+    {
+      "text": "1.0.0-beta.270 — From History and Schedule to the day's page",
+      "link": "/releases/1.0.0-beta.270"
+    },
+    {
+      "text": "1.0.0-beta.269 — Events save as you go; workspace templates",
+      "link": "/releases/1.0.0-beta.269"
+    },
+    {
+      "text": "1.0.0-beta.268 — Capture without leaving; Sign off where you are; a wider sidebar",
+      "link": "/releases/1.0.0-beta.268"
+    },
+    {
+      "text": "1.0.0-beta.267 — Schedule fits a half-width pane",
+      "link": "/releases/1.0.0-beta.267"
+    },
+    {
+      "text": "1.0.0-beta.266 — The day in a split, folders in place, starter templates",
+      "link": "/releases/1.0.0-beta.266"
+    },
+    {
+      "text": "1.0.0-beta.265 — One meaning for \"plan\", and a missed deadline stays visible",
+      "link": "/releases/1.0.0-beta.265"
+    },
+    {
+      "text": "1.0.0-beta.264 — Projects tell the truth about what's late and what's due",
+      "link": "/releases/1.0.0-beta.264"
+    },
+    {
+      "text": "1.0.0-beta.263 — Make a task while you write",
+      "link": "/releases/1.0.0-beta.263"
+    },
+    {
+      "text": "1.0.0-beta.262 — Find any project or tag; a stronger New tab search",
+      "link": "/releases/1.0.0-beta.262"
+    },
+    {
+      "text": "1.0.0-beta.261 — \"Sidebar\" everywhere",
+      "link": "/releases/1.0.0-beta.261"
+    },
+    {
+      "text": "1.0.0-beta.260 — Notes home and tag pages match the other screens",
+      "link": "/releases/1.0.0-beta.260"
+    },
+    {
+      "text": "1.0.0-beta.259 — Delete from the menus, and every delete asks first",
+      "link": "/releases/1.0.0-beta.259"
+    },
+    {
+      "text": "1.0.0-beta.258 — Names are links",
+      "link": "/releases/1.0.0-beta.258"
+    },
+    {
+      "text": "1.0.0-beta.257 — Manage a note from anywhere it shows",
+      "link": "/releases/1.0.0-beta.257"
+    },
+    {
+      "text": "1.0.0-beta.256 — Events open beside, like tasks",
+      "link": "/releases/1.0.0-beta.256"
+    },
+    {
+      "text": "1.0.0-beta.255 — Long lists stay short",
+      "link": "/releases/1.0.0-beta.255"
+    },
+    {
+      "text": "1.0.0-beta.254 — \"To the side\" never covers Schedule or your page",
+      "link": "/releases/1.0.0-beta.254"
+    },
+    {
+      "text": "1.0.0-beta.253 — Open a project from any detail tab; see a task in Schedule",
+      "link": "/releases/1.0.0-beta.253"
+    },
+    {
+      "text": "1.0.0-beta.252 — Tasks: four tabs, and the filters where you can see them",
+      "link": "/releases/1.0.0-beta.252"
+    },
+    {
+      "text": "1.0.0-beta.251 — Every dialog closes on Escape and gives your place back",
+      "link": "/releases/1.0.0-beta.251"
+    },
+    {
+      "text": "1.0.0-beta.250 — Tasks and routines open beside, and your page stays put",
+      "link": "/releases/1.0.0-beta.250"
+    },
+    {
+      "text": "1.0.0-beta.249 — Easier to hit: bigger click and tap areas",
+      "link": "/releases/1.0.0-beta.249"
+    },
+    {
+      "text": "1.0.0-beta.248 — Clearer names: Tasks & dates, Sidebar, and the view you came from",
+      "link": "/releases/1.0.0-beta.248"
+    },
+    {
+      "text": "1.0.0-beta.247 — Folders on a project's Notes tab",
+      "link": "/releases/1.0.0-beta.247"
+    },
+    {
+      "text": "1.0.0-beta.246 — Deleting a project or area, with a choice for what's in it",
+      "link": "/releases/1.0.0-beta.246"
+    },
+    {
+      "text": "1.0.0-beta.245 — Recent starts folded; Month labels retired",
+      "link": "/releases/1.0.0-beta.245"
+    },
+    {
+      "text": "1.0.0-beta.244 — Escape closes Quick capture; the palette works from the keyboard",
+      "link": "/releases/1.0.0-beta.244"
+    },
+    {
+      "text": "1.0.0-beta.243 — Readable task rows on the phone",
+      "link": "/releases/1.0.0-beta.243"
+    },
+    {
+      "text": "1.0.0-beta.242 — History says what happened",
+      "link": "/releases/1.0.0-beta.242"
+    },
+    {
+      "text": "1.0.0-beta.241 — A project's page shows the first time you open it",
+      "link": "/releases/1.0.0-beta.241"
+    },
+    {
+      "text": "1.0.0-beta.240 — Detailed view takes drops; the list stays on the task you opened",
+      "link": "/releases/1.0.0-beta.240"
+    },
+    {
+      "text": "1.0.0-beta.239 — The sidebar's Notes is one tree",
+      "link": "/releases/1.0.0-beta.239"
+    },
+    {
+      "text": "1.0.0-beta.238 — A fuller sample vault for development",
+      "link": "/releases/1.0.0-beta.238"
+    },
+    {
+      "text": "1.0.0-beta.237 — A fuller SCALE dataset, and dev settings under the Hollow name",
+      "link": "/releases/1.0.0-beta.237"
+    },
+    {
+      "text": "1.0.0-beta.236 — The sidebar button stays in one place",
+      "link": "/releases/1.0.0-beta.236"
+    },
+    {
+      "text": "1.0.0-beta.235 — Deleting a task or note tidies up its links",
+      "link": "/releases/1.0.0-beta.235"
+    },
+    {
+      "text": "1.0.0-beta.234 — Events always shows in the journal's margin",
+      "link": "/releases/1.0.0-beta.234"
+    },
+    {
+      "text": "1.0.0-beta.233 — A brief sync server hiccup no longer reads as \"Sync stalled\"",
+      "link": "/releases/1.0.0-beta.233"
+    },
+    {
+      "text": "1.0.0-beta.232 — The phone no longer freezes when you open a task",
+      "link": "/releases/1.0.0-beta.232"
+    },
+    {
+      "text": "1.0.0-beta.231 — Four fixes: template edits, today's tasks, split notes, History",
+      "link": "/releases/1.0.0-beta.231"
+    },
+    {
+      "text": "1.0.0-beta.230 — Layouts are starting points",
+      "link": "/releases/1.0.0-beta.230"
+    },
+    {
+      "text": "1.0.0-beta.229 — Workspaces",
+      "link": "/releases/1.0.0-beta.229"
+    },
+    {
+      "text": "1.0.0-beta.228 — Tasks · Today matches Home",
+      "link": "/releases/1.0.0-beta.228"
+    },
+    {
+      "text": "1.0.0-beta.227 — One name for each widget",
+      "link": "/releases/1.0.0-beta.227"
+    },
+    {
+      "text": "1.0.0-beta.226 — A project's Next up, Blocked and Deadline agree everywhere",
+      "link": "/releases/1.0.0-beta.226"
+    },
+    {
+      "text": "1.0.0-beta.225 — Routines open beside the list",
+      "link": "/releases/1.0.0-beta.225"
+    },
+    {
+      "text": "1.0.0-beta.224 — Add a widget right where you want it",
+      "link": "/releases/1.0.0-beta.224"
+    },
+    {
+      "text": "1.0.0-beta.223 — One Pinned and Recent",
+      "link": "/releases/1.0.0-beta.223"
+    },
+    {
+      "text": "1.0.0-beta.222 — One Routines everywhere",
+      "link": "/releases/1.0.0-beta.222"
+    },
+    {
+      "text": "1.0.0-beta.221 — Resize widget cards",
+      "link": "/releases/1.0.0-beta.221"
+    },
+    {
+      "text": "1.0.0-beta.220 — Drag the whole card",
+      "link": "/releases/1.0.0-beta.220"
+    },
+    {
+      "text": "1.0.0-beta.219 — One Today's tasks everywhere",
+      "link": "/releases/1.0.0-beta.219"
+    },
+    {
+      "text": "1.0.0-beta.218 — Drag tasks onto Schedule to plan them",
+      "link": "/releases/1.0.0-beta.218"
+    },
+    {
+      "text": "1.0.0-beta.217 — Widgets stay where you put them",
+      "link": "/releases/1.0.0-beta.217"
+    },
+    {
+      "text": "1.0.0-beta.216 — Project and task templates",
+      "link": "/releases/1.0.0-beta.216"
+    },
+    {
+      "text": "1.0.0-beta.215 — Lists and tables, tidied",
+      "link": "/releases/1.0.0-beta.215"
+    },
+    {
+      "text": "1.0.0-beta.214 — Tasks opens on Overview",
+      "link": "/releases/1.0.0-beta.214"
+    },
+    {
+      "text": "1.0.0-beta.213 — Arrange the sidebar",
+      "link": "/releases/1.0.0-beta.213"
+    },
+    {
+      "text": "1.0.0-beta.212 — History as a table",
+      "link": "/releases/1.0.0-beta.212"
+    },
+    {
+      "text": "1.0.0-beta.211 — More widgets for notes",
+      "link": "/releases/1.0.0-beta.211"
+    },
+    {
+      "text": "1.0.0-beta.210 — A tidier command palette",
+      "link": "/releases/1.0.0-beta.210"
+    },
+    {
+      "text": "1.0.0-beta.209 — Settings, lined up",
+      "link": "/releases/1.0.0-beta.209"
+    },
+    {
+      "text": "1.0.0-beta.208 — Templates look like a note",
+      "link": "/releases/1.0.0-beta.208"
+    },
+    {
+      "text": "1.0.0-beta.207 — Editing widgets",
+      "link": "/releases/1.0.0-beta.207"
+    },
+    {
+      "text": "1.0.0-beta.206 — One header for every screen",
+      "link": "/releases/1.0.0-beta.206"
+    },
+    {
+      "text": "1.0.0-beta.205 — Tidier buttons and text sizes",
+      "link": "/releases/1.0.0-beta.205"
+    },
+    {
+      "text": "1.0.0-beta.204 — One set of toolbar icons",
+      "link": "/releases/1.0.0-beta.204"
+    },
+    {
+      "text": "1.0.0-beta.203 — Routines in Tasks",
+      "link": "/releases/1.0.0-beta.203"
+    },
+    {
+      "text": "1.0.0-beta.202 — Templates keep their text",
+      "link": "/releases/1.0.0-beta.202"
+    },
+    {
+      "text": "1.0.0-beta.201 — Small fixes",
+      "link": "/releases/1.0.0-beta.201"
+    },
+    {
+      "text": "1.0.0-beta.200 — Home on the phone",
+      "link": "/releases/1.0.0-beta.200"
+    },
+    {
+      "text": "1.0.0-beta.199 — Events in Tasks, a slimmer History, Routines stats and rest days, widgets in more places",
+      "link": "/releases/1.0.0-beta.199"
+    },
+    {
+      "text": "1.0.0-beta.198 — Undo brings back the same item; old calendar entries become events",
+      "link": "/releases/1.0.0-beta.198"
+    },
+    {
+      "text": "1.0.0-beta.197 — Home, your day at a glance",
+      "link": "/releases/1.0.0-beta.197"
+    },
+    {
+      "text": "1.0.0-beta.196 — Tasks has two views: Simple and Detailed",
+      "link": "/releases/1.0.0-beta.196"
+    },
+    {
+      "text": "1.0.0-beta.195 — Tasks and events share one editor",
+      "link": "/releases/1.0.0-beta.195"
+    },
+    {
+      "text": "1.0.0-beta.194 — Copy as Markdown, one typewriter setting, tags in the palette",
+      "link": "/releases/1.0.0-beta.194"
+    },
+    {
+      "text": "1.0.0-beta.193 — Schedule makes events, a new Tasks header, a sidebar that can hide",
+      "link": "/releases/1.0.0-beta.193"
+    },
+    {
+      "text": "1.0.0-beta.192 — Review becomes History; Focus this week is gone",
+      "link": "/releases/1.0.0-beta.192"
+    },
+    {
+      "text": "1.0.0-beta.191 — Events, triage views, and a project home that says where things stand",
+      "link": "/releases/1.0.0-beta.191"
+    },
+    {
+      "text": "1.0.0-beta.190 — A real journal preview, a full-day Schedule, and quieter rail headings",
+      "link": "/releases/1.0.0-beta.190"
+    },
+    {
+      "text": "1.0.0-beta.189 — The taskbar icon survives an update",
+      "link": "/releases/1.0.0-beta.189"
+    },
+    {
+      "text": "1.0.0-beta.188 — A new app icon",
+      "link": "/releases/1.0.0-beta.188"
+    },
+    {
+      "text": "1.0.0-beta.187 — A Routines tab, and tags that pull in tasks",
+      "link": "/releases/1.0.0-beta.187"
+    },
+    {
+      "text": "1.0.0-beta.186 — A project home you arrange yourself",
+      "link": "/releases/1.0.0-beta.186"
+    },
+    {
+      "text": "1.0.0-beta.185 — Task views: Rows, Checklist, Table, and saved views",
+      "link": "/releases/1.0.0-beta.185"
+    },
+    {
+      "text": "1.0.0-beta.184 — Browser tabs, and a blank new tab",
+      "link": "/releases/1.0.0-beta.184"
+    },
+    {
+      "text": "1.0.0-beta.183 — Faster project pages on a large vault",
+      "link": "/releases/1.0.0-beta.183"
+    },
+    {
+      "text": "1.0.0-beta.182 — Open offline without signing in, and a question before merging into an account",
+      "link": "/releases/1.0.0-beta.182"
+    },
+    {
+      "text": "1.0.0-beta.181 — Ticking a routine from the journal; deleting a project",
+      "link": "/releases/1.0.0-beta.181"
+    },
+    {
+      "text": "1.0.0-beta.180 — Sort tasks by priority",
+      "link": "/releases/1.0.0-beta.180"
+    },
+    {
+      "text": "1.0.0-beta.179 — New projects open, and the Notes tree works more like Explorer",
+      "link": "/releases/1.0.0-beta.179"
+    },
+    {
+      "text": "1.0.0-beta.178 — A wider page, a tidier note header, and Link a note where you clicked",
+      "link": "/releases/1.0.0-beta.178"
+    },
+    {
+      "text": "1.0.0-beta.177 — Gaps between bullets go away, and a note keeps your place",
+      "link": "/releases/1.0.0-beta.177"
+    },
+    {
+      "text": "1.0.0-beta.176 — On the phone: grey journal pages, values for routines, new events",
+      "link": "/releases/1.0.0-beta.176"
+    },
+    {
+      "text": "1.0.0-beta.175 — Your Google Calendar on Schedule",
+      "link": "/releases/1.0.0-beta.175"
+    },
+    {
+      "text": "1.0.0-beta.174 — A menu on a subtask's ⠿: indent, move, make it a task",
+      "link": "/releases/1.0.0-beta.174"
+    },
+    {
+      "text": "1.0.0-beta.173 — A note's adds on the phone",
+      "link": "/releases/1.0.0-beta.173"
+    },
+    {
+      "text": "1.0.0-beta.172 — Tags on the phone",
+      "link": "/releases/1.0.0-beta.172"
+    },
+    {
+      "text": "1.0.0-beta.171 — Pasting from Word, restoring from the \"newer version\" message, rename in Recent",
+      "link": "/releases/1.0.0-beta.171"
+    },
+    {
+      "text": "1.0.0-beta.170 — Events of your own",
+      "link": "/releases/1.0.0-beta.170"
+    },
+    {
+      "text": "1.0.0-beta.169 — Schedule's date picker, note adds in Focus mode, tags on a project's Tasks",
+      "link": "/releases/1.0.0-beta.169"
+    },
+    {
+      "text": "1.0.0-beta.168 — Routines with measures, and areas",
+      "link": "/releases/1.0.0-beta.168"
+    },
+    {
+      "text": "1.0.0-beta.167 — Tags on tasks and routines",
+      "link": "/releases/1.0.0-beta.167"
+    },
+    {
+      "text": "1.0.0-beta.166 — A page for every tag",
+      "link": "/releases/1.0.0-beta.166"
+    },
+    {
+      "text": "1.0.0-beta.165 — Edit a task right in the list",
+      "link": "/releases/1.0.0-beta.165"
+    },
+    {
+      "text": "1.0.0-beta.164 — The journal's date is the calendar",
+      "link": "/releases/1.0.0-beta.164"
+    },
+    {
+      "text": "1.0.0-beta.163 — All notes as a table",
+      "link": "/releases/1.0.0-beta.163"
+    },
+    {
+      "text": "1.0.0-beta.162 — Review is your week, and the numbers move to their screens",
+      "link": "/releases/1.0.0-beta.162"
+    },
+    {
+      "text": "1.0.0-beta.161 — A calmer project Overview",
+      "link": "/releases/1.0.0-beta.161"
+    },
+    {
+      "text": "1.0.0-beta.160 — No top bar: the tabs carry it",
+      "link": "/releases/1.0.0-beta.160"
+    },
+    {
+      "text": "1.0.0-beta.159 — Sub-tasks can have their own sub-tasks",
+      "link": "/releases/1.0.0-beta.159"
+    },
+    {
+      "text": "1.0.0-beta.158 — Adding tasks and links beside a note, and tasks for a journal day",
+      "link": "/releases/1.0.0-beta.158"
+    },
+    {
+      "text": "1.0.0-beta.157 — A date picker beside the date, and custom fields removed",
+      "link": "/releases/1.0.0-beta.157"
+    },
+    {
+      "text": "1.0.0-beta.156 — Templates keep the caret while they save",
+      "link": "/releases/1.0.0-beta.156"
+    },
+    {
+      "text": "1.0.0-beta.155 — Journal days you only looked at stay unsaved, and days ahead",
+      "link": "/releases/1.0.0-beta.155"
+    },
+    {
+      "text": "1.0.0-beta.154 — Loose tasks in Tasks, an optional milestone",
+      "link": "/releases/1.0.0-beta.154"
+    },
+    {
+      "text": "1.0.0-beta.153 — The notes tree in the sidebar, menus on every row, New tab after the last tab",
+      "link": "/releases/1.0.0-beta.153"
+    },
+    {
+      "text": "1.0.0-beta.152 — A caret you can see, and Esc out of Focus",
+      "link": "/releases/1.0.0-beta.152"
+    },
+    {
+      "text": "1.0.0-beta.151 — Safer rollbacks, Word-style editing, narrow windows",
+      "link": "/releases/1.0.0-beta.151"
+    },
+    {
+      "text": "1.0.0-beta.150 — Fixes from beta testing",
+      "link": "/releases/1.0.0-beta.150"
+    },
+    {
+      "text": "1.0.0-beta.149 — Focus mode can fill the whole screen",
+      "link": "/releases/1.0.0-beta.149"
+    },
+    {
+      "text": "1.0.0-beta.148 — When Hollow crashes, it now says so",
+      "link": "/releases/1.0.0-beta.148"
+    },
+    {
+      "text": "1.0.0-beta.147 — The Day tab is gone; the Journal's margin shows your day",
+      "link": "/releases/1.0.0-beta.147"
+    },
+    {
+      "text": "1.0.0-beta.146 — On the phone: the tab switcher's last touches",
+      "link": "/releases/1.0.0-beta.146"
+    },
+    {
+      "text": "1.0.0-beta.145 — On the phone: choose what opens",
+      "link": "/releases/1.0.0-beta.145"
+    },
+    {
+      "text": "1.0.0-beta.144 — On the phone: Projects",
+      "link": "/releases/1.0.0-beta.144"
+    },
+    {
+      "text": "1.0.0-beta.143 — On the phone: Schedule and Notes home",
+      "link": "/releases/1.0.0-beta.143"
+    },
+    {
+      "text": "1.0.0-beta.142 — On the phone: the drawer is the computer's sidebar",
+      "link": "/releases/1.0.0-beta.142"
+    },
+    {
+      "text": "1.0.0-beta.141 — On the phone: tasks on Tasks · Today, and a New that fits the screen",
+      "link": "/releases/1.0.0-beta.141"
+    },
+    {
+      "text": "1.0.0-beta.140 — One icon each, and a sidebar foot that stays put",
+      "link": "/releases/1.0.0-beta.140"
+    },
+    {
+      "text": "1.0.0-beta.139 — Detail tabs, all the way through",
+      "link": "/releases/1.0.0-beta.139"
+    },
+    {
+      "text": "1.0.0-beta.138 — Detail tabs",
+      "link": "/releases/1.0.0-beta.138"
+    },
+    {
+      "text": "1.0.0-beta.137 — Tidying under Focus mode",
+      "link": "/releases/1.0.0-beta.137"
+    },
+    {
+      "text": "1.0.0-beta.136 — The line beside the Day is an ordinary line",
+      "link": "/releases/1.0.0-beta.136"
+    },
+    {
+      "text": "1.0.0-beta.135 — Journal and Day, a layout on Ctrl+2",
+      "link": "/releases/1.0.0-beta.135"
+    },
+    {
+      "text": "1.0.0-beta.134 — Projects in the views, a sidebar that folds where you click",
+      "link": "/releases/1.0.0-beta.134"
+    },
+    {
+      "text": "1.0.0-beta.133 — An outline at the edge of Focus",
+      "link": "/releases/1.0.0-beta.133"
+    },
+    {
+      "text": "1.0.0-beta.132 — A quieter Focus",
+      "link": "/releases/1.0.0-beta.132"
+    },
+    {
+      "text": "1.0.0-beta.131 — The journal's day, and a way through it",
+      "link": "/releases/1.0.0-beta.131"
+    },
+    {
+      "text": "1.0.0-beta.130 — Beside the note",
+      "link": "/releases/1.0.0-beta.130"
+    },
+    {
+      "text": "1.0.0-beta.129 — Links as chips",
+      "link": "/releases/1.0.0-beta.129"
+    },
+    {
+      "text": "1.0.0-beta.128 — The toolbar stays",
+      "link": "/releases/1.0.0-beta.128"
+    },
+    {
+      "text": "1.0.0-beta.127 — A note on its own has no header bar",
+      "link": "/releases/1.0.0-beta.127"
+    },
+    {
+      "text": "1.0.0-beta.126 — Routines in Tasks",
+      "link": "/releases/1.0.0-beta.126"
+    },
+    {
+      "text": "1.0.0-beta.125 — A clearer way out of Focus mode",
+      "link": "/releases/1.0.0-beta.125"
+    },
+    {
+      "text": "1.0.0-beta.124 — A calmer sidebar",
+      "link": "/releases/1.0.0-beta.124"
+    },
+    {
+      "text": "1.0.0-beta.123 — Undo a change from History",
+      "link": "/releases/1.0.0-beta.123"
+    },
+    {
+      "text": "1.0.0-beta.122 — One item's History",
+      "link": "/releases/1.0.0-beta.122"
+    },
+    {
+      "text": "1.0.0-beta.121 — History",
+      "link": "/releases/1.0.0-beta.121"
+    },
+    {
+      "text": "1.0.0-beta.120 — Groundwork for History",
+      "link": "/releases/1.0.0-beta.120"
+    },
+    {
+      "text": "1.0.0-beta.119 — Add and stretch tasks right on Schedule",
+      "link": "/releases/1.0.0-beta.119"
+    },
+    {
+      "text": "1.0.0-beta.116 — Long notes open fast",
+      "link": "/releases/1.0.0-beta.116"
+    },
+    {
+      "text": "1.0.0-beta.115 — Tidier editor code",
+      "link": "/releases/1.0.0-beta.115"
+    },
+    {
+      "text": "1.0.0-beta.114 — Dates in one place",
+      "link": "/releases/1.0.0-beta.114"
+    },
+    {
+      "text": "1.0.0-beta.113 — Test tools",
+      "link": "/releases/1.0.0-beta.113"
+    },
+    {
+      "text": "1.0.0-beta.112 — Quicker start",
+      "link": "/releases/1.0.0-beta.112"
+    },
+    {
+      "text": "1.0.0-beta.111 — Faster task lists",
+      "link": "/releases/1.0.0-beta.111"
+    },
+    {
+      "text": "1.0.0-beta.110 — Upkeep",
+      "link": "/releases/1.0.0-beta.110"
+    },
+    {
+      "text": "1.0.0-beta.109 — Sync and habit fixes",
+      "link": "/releases/1.0.0-beta.109"
+    },
+    {
+      "text": "1.0.0-beta.108 — Project pages",
+      "link": "/releases/1.0.0-beta.108"
+    },
+    {
+      "text": "1.0.0-beta.107 — Lighter on big vaults",
+      "link": "/releases/1.0.0-beta.107"
+    },
+    {
+      "text": "1.0.0-beta.106 — Quicker writing",
+      "link": "/releases/1.0.0-beta.106"
+    },
+    {
+      "text": "1.0.0-beta.105 — Milestones that stay put",
+      "link": "/releases/1.0.0-beta.105"
+    },
+    {
+      "text": "1.0.0-beta.104 — Both kept",
+      "link": "/releases/1.0.0-beta.104"
+    },
+    {
+      "text": "1.0.0-beta.103 — Quick and right",
+      "link": "/releases/1.0.0-beta.103"
+    },
+    {
+      "text": "1.0.0-beta.102 — Safe exits",
+      "link": "/releases/1.0.0-beta.102"
+    },
+    {
+      "text": "1.0.0-beta.101 — Steady",
+      "link": "/releases/1.0.0-beta.101"
+    },
+    {
+      "text": "1.0.0-beta.100 — Nothing lost on the way out",
+      "link": "/releases/1.0.0-beta.100"
+    },
+    {
+      "text": "1.0.0-beta.99 — Writing in Focus",
+      "link": "/releases/1.0.0-beta.99"
+    },
+    {
+      "text": "1.0.0-beta.98 — A note's project",
+      "link": "/releases/1.0.0-beta.98"
+    },
+    {
+      "text": "1.0.0-beta.97 — Notes home",
+      "link": "/releases/1.0.0-beta.97"
+    },
+    {
+      "text": "1.0.0-beta.96 — A project's week",
+      "link": "/releases/1.0.0-beta.96"
+    },
+    {
+      "text": "1.0.0-beta.95 — A new project Overview",
+      "link": "/releases/1.0.0-beta.95"
+    },
+    {
+      "text": "1.0.0-beta.94 — Move milestones on the Timeline",
+      "link": "/releases/1.0.0-beta.94"
+    },
+    {
+      "text": "1.0.0-beta.93 — Project cards in the sidebar",
+      "link": "/releases/1.0.0-beta.93"
+    },
+    {
+      "text": "1.0.0-beta.92 — Projects at a glance",
+      "link": "/releases/1.0.0-beta.92"
+    },
+    {
+      "text": "1.0.0-beta.91 — Review on the phone",
+      "link": "/releases/1.0.0-beta.91"
+    },
+    {
+      "text": "1.0.0-beta.90 — Focus for the week",
+      "link": "/releases/1.0.0-beta.90"
+    },
+    {
+      "text": "1.0.0-beta.89 — Review looks ahead",
+      "link": "/releases/1.0.0-beta.89"
+    },
+    {
+      "text": "1.0.0-beta.88 — Review takes over from the Today dashboard",
+      "link": "/releases/1.0.0-beta.88"
+    },
+    {
+      "text": "1.0.0-beta.87 — Start of day",
+      "link": "/releases/1.0.0-beta.87"
+    },
+    {
+      "text": "1.0.0-beta.86 — Review",
+      "link": "/releases/1.0.0-beta.86"
+    },
+    {
+      "text": "1.0.0-beta.85 — Groundwork for Review",
+      "link": "/releases/1.0.0-beta.85"
+    },
+    {
+      "text": "1.0.0-beta.84 — New names for the views",
+      "link": "/releases/1.0.0-beta.84"
+    },
+    {
+      "text": "1.0.0-beta.83 — A tidier Pinned",
+      "link": "/releases/1.0.0-beta.83"
+    },
+    {
+      "text": "1.0.0-beta.82 — Quicker lookups on big libraries",
+      "link": "/releases/1.0.0-beta.82"
+    },
+    {
+      "text": "1.0.0-beta.81 — Notes on the phone",
+      "link": "/releases/1.0.0-beta.81"
+    },
+    {
+      "text": "1.0.0-beta.80 — Behind the scenes",
+      "link": "/releases/1.0.0-beta.80"
+    },
+    {
+      "text": "1.0.0-beta.79 — Lighter on big libraries",
+      "link": "/releases/1.0.0-beta.79"
+    },
+    {
+      "text": "1.0.0-beta.78 — Browse your notes one folder at a time",
+      "link": "/releases/1.0.0-beta.78"
+    },
+    {
+      "text": "1.0.0-beta.77 — A home for your notes",
+      "link": "/releases/1.0.0-beta.77"
+    },
+    {
+      "text": "1.0.0-beta.76 — Pin a note, and see where it lives",
+      "link": "/releases/1.0.0-beta.76"
+    },
+    {
+      "text": "1.0.0-beta.75 — Find a note from the sidebar",
+      "link": "/releases/1.0.0-beta.75"
+    },
+    {
+      "text": "1.0.0-beta.74 — The sidebar keeps its icons",
+      "link": "/releases/1.0.0-beta.74"
+    },
+    {
+      "text": "1.0.0-beta.73 — Tabs stay put",
+      "link": "/releases/1.0.0-beta.73"
+    },
+    {
+      "text": "1.0.0-beta.72 — Screens that fit half and quarter panes",
+      "link": "/releases/1.0.0-beta.72"
+    },
+    {
+      "text": "1.0.0-beta.71 — One row of controls",
+      "link": "/releases/1.0.0-beta.71"
+    },
+    {
+      "text": "1.0.0-beta.70 — A Layout panel, and quieter pane buttons",
+      "link": "/releases/1.0.0-beta.70"
+    },
+    {
+      "text": "1.0.0-beta.69 — The Today dashboard, regrouped",
+      "link": "/releases/1.0.0-beta.69"
+    },
+    {
+      "text": "1.0.0-beta.68 — A tidier sidebar",
+      "link": "/releases/1.0.0-beta.68"
+    },
+    {
+      "text": "1.0.0-beta.67 — A quieter sidebar, and fixes from the desk review",
+      "link": "/releases/1.0.0-beta.67"
+    },
     {
       "text": "1.0.0-beta.66 — Faster, sturdier sync",
       "link": "/releases/1.0.0-beta.66"
