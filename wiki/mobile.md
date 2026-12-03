@@ -409,6 +409,32 @@ it has and whether it is saved. Each part is a link:
 A journal page has its date row instead (see [The journal on the phone](#the-journal-on-the-phone)),
 and its line under that is how many words it has and whether it is saved.
 
+## Reading a note
+
+A note you reach by following a link opens as a page to read: a `[[link]]` or a mention in the
+text, or a note under **See also**. A note you open any other way, from the drawer, **Notes** or
+**Search**, opens to write in, as before. A journal page always opens to write in.
+
+- **Edit**, beside **⋯** at the top, opens the page to write in. To read it again, tap **⋯**, then
+  **Read**.
+- While a note reads, its text can't be changed, but the boxes of a checklist can still be ticked.
+- **Contents**, at the top of a note with three headings or more, lists its headings. Tap one to go
+  to it.
+- A note with a type shows a row with the type and how many fields it has. Tap it to see the fields.
+- **See also**, under the text, says how many notes link to this one, mention it, or share a tag
+  with it. Tap it to see them, and tap a note to read it.
+- A link to a note that doesn't exist yet is red. Tap it to **Write it**: choose a note type or **A
+  plain note**, and the note is made in the same folder, ready to write in.
+- **‹** at the top goes back to the page before, read or being written as you left it.
+
+Rather have links open notes to write in? Choose **Settings → Writing → Open notes from links in →
+Edit**.
+
+**Home pages.** A folder can have a [home page](notes.md#home-pages). Press and hold the folder in
+the drawer and choose **Set home page**, then the note; or tap **⋯** on a note and choose **Make
+this the folder's home page**. Open the folder in **Notes** (with **Filter**) and the page shows
+over its notes: **Read** opens it as a page, **Edit** to write in.
+
 ## Writing
 
 Tap in a note to start typing. The bottom bar changes to the format row: **↶** (Undo), **B**,

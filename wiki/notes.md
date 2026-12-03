@@ -370,7 +370,7 @@ hold a selected note for the selection's menu, and tap **✕** to stop.
 A note you reach by following a link opens as a page to read, the way a wiki does: a `[[link]]` in
 the text, a mention, a note in the margin, or one under **See also**. A note you open any other
 way, from the sidebar, All notes or a search, opens to edit, as before. Journal pages and Focus
-mode always edit. Computer only for now.
+mode always edit. On the phone, see [Reading a note on the phone](mobile.md#reading-a-note).
 
 **Read · Edit**, in the note's header, switches between the two. While a note reads:
 
@@ -408,6 +408,8 @@ for and to link to the notes that matter most.
   home page; deleting it removes it (and **Undo** brings it back).
 - A project's home page is its **Project page**: see *Projects and areas*. The Journal and Unfiled
   have none.
+- On the phone, press and hold the folder in the drawer for **Set home page**, and open the folder in
+  **Notes** to see the page over its notes.
 
 ## The editor
 
