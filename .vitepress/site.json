@@ -1,7 +1,7 @@
 {
   "base": "/hollow-docs/",
   "publicDownloads": false,
-  "version": "1.0.0-beta.604",
+  "version": "1.0.0-beta.605",
   "prerelease": true,
   "guide": [
     {
@@ -110,6 +110,10 @@
     }
   ],
   "releases": [
+    {
+      "text": "1.0.0-beta.605 — Home pages",
+      "link": "/releases/1.0.0-beta.605"
+    },
     {
       "text": "1.0.0-beta.604 — Read your notes like a wiki",
       "link": "/releases/1.0.0-beta.604"

@@ -341,8 +341,11 @@ milestones over six weeks and a Brief note), and asks you to name a project from
 - **Notes** is [All notes](notes.md#all-notes) for the project: the same table or grid, search,
   **Filter ▾** and **Display ▾**, over the notes filed in the project's folder and the ones linked to it
   from elsewhere, without a Project column (they are all this project's). The **Project page** —
-  the project's own note — is the first row, marked **Project page**, whatever the sort; until
-  there is one, **Write the project page** over the table starts it. The project's folders are in **Browse ▾** under the title: click one to open
+  the project's own note — is its home page: shown to read over the table, and the first row,
+  marked **Project page**, whatever the sort; until there is one, **Write the project page** over
+  the table starts it. Any note in the project's folder can be its page instead: right-click the
+  project in the sidebar and pick **Set home page**, or right-click the note and choose **Make this
+  the project's home page**. A page you chose keeps its own name when the project is renamed. The project's folders are in **Browse ▾** under the title: click one to open
   it (its subfolders' notes too), and **Notes** in the path goes back to the whole project.
   **Filter ▾ → Linked from elsewhere** lists only the notes that live in other folders. **Graph**, beside
   **Table** and **Grid**, draws the notes with the project's tasks. **＋ Folder** makes a folder at

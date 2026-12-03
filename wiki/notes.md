@@ -392,6 +392,23 @@ switches back to **Read**). **Back** returns to a page the way you left it, read
 Rather have links open notes to edit? Choose **Settings → Writing → Open notes from links in →
 Edit**.
 
+### Home pages
+
+A folder can have a **home page**: one of its notes, shown as a page to read when you open the
+folder in All notes, with the folder's notes listed under it. Use it to say what the folder is
+for and to link to the notes that matter most.
+
+- To choose one, right-click the folder in the sidebar and pick **Set home page**, then the note.
+  Or right-click a note and choose **Make this the folder's home page**.
+- The home page has a small house beside it in the sidebar and comes first in its folder.
+- In All notes, click its title or **Read** to open it as a page, or **Edit** to write in it. Its
+  links open the notes they name, to read. It is put away while you search or use a lens.
+- To stop using it, right-click the note and choose **Remove as the folder's home page**, or pick
+  **Set home page → No home page** on the folder. Renaming or moving the note keeps it as the
+  home page; deleting it removes it (and **Undo** brings it back).
+- A project's home page is its **Project page**: see *Projects and areas*. The Journal and Unfiled
+  have none.
+
 ## The editor
 
 The page is a flat column at a comfortable reading width, centred in the window.

@@ -3,6 +3,7 @@
 Every version of Hollow, newest first. The version you are running is shown in
 **Settings → About**, and **Help → What's new** shows its notes inside the app.
 
+- [1.0.0-beta.605 — Home pages](1.0.0-beta.605.md)
 - [1.0.0-beta.604 — Read your notes like a wiki](1.0.0-beta.604.md)
 - [1.0.0-beta.603 — Undo stays put, and projects show what's in progress](1.0.0-beta.603.md)
 - [1.0.0-beta.602 — A tip the first time you open a screen](1.0.0-beta.602.md)
