@@ -393,7 +393,8 @@ it opens in **Tasks**, or press and hold it for the same menu a task has there. 
 opens **Tasks** showing only this tag's tasks. **Show in All notes ›** opens the [Notes](#notes) screen showing only the notes with
 this tag. **Rename** gives
 the tag a new name on everything that carries it, **Merge into…** folds it into another tag, and
-**Delete tag…** takes it off everything (it asks first).
+**Delete tag…** takes it off everything (it asks first). A tag's **intro**, if you chose one on
+the computer, leads the page: tap **Read** to read it. The notes are grouped by type when any has one.
 See [Tag pages](notes.md#tag-pages) for more.
 
 ## A note
@@ -423,8 +424,11 @@ text, or a note under **See also**. A note you open any other way, from the draw
 - A note with a type shows a row with the type and how many fields it has. Tap it to see the fields.
 - **See also**, under the text, says how many notes link to this one, mention it, or share a tag
   with it. Tap it to see them, and tap a note to read it.
+- **Press and hold a link** to see the note it names, its title and first lines, with **Open**.
 - A link to a note that doesn't exist yet is red. Tap it to **Write it**: choose a note type or **A
   plain note**, and the note is made in the same folder, ready to write in.
+- **Notes → Filter → Wanted** lists the notes your links name that you haven't written yet, as on the
+  computer, each with **Write it**.
 - **‹** at the top goes back to the page before, read or being written as you left it.
 
 Rather have links open notes to write in? Choose **Settings → Writing → Open notes from links in →

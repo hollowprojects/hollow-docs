@@ -124,7 +124,8 @@ After **Set up Hollow**, the first time you open **Tasks**, **Schedule**, **Proj
 is for and the words it uses. **Learn more** opens this guide on that screen's page. **Got it** puts
 the card away for good on that screen. **Turn off tips**, under it, puts every screen's card away.
 To see them all again, open **Settings → Desk** and choose **Show screen tips again**. Tips are
-remembered on each computer separately, and are on the desktop app for now.
+remembered on each device separately. The phone has them too, worded for a finger; there, **Show
+screen tips again** is under **Settings → Phone**.
 
 ### On the phone
 

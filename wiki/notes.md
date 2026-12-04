@@ -154,6 +154,12 @@ Every tag has a page of its own. Open it by typing `#` and its name in the comma
 **#tag**, and shows:
 
 - how many notes, tasks and routines carry the tag, and how many projects they span;
+- the tag's **intro**, if you have chosen one: a note shown at the top as you would read it, so
+  its links open the notes they name. Right-click a note in the list and choose **Make it the intro
+  to #tag** to choose it. **Read** and **Edit** open it, and **Remove** (or **Remove as the
+  intro** on its row) stops it leading the page; the note itself stays. Its row in the list says
+  **Intro**. The intro follows the tag through a rename or a merge, and is kept with your account,
+  so your other devices show it too;
 - **Tasks** with the tag, then **Routines**, then **Notes**, most recently changed first. The tasks
   are the same list as Tasks, grouped by the project or area each is filed in: click a task's box
   to mark it done (**Undo** on its line puts it back), and click the task to open it as
@@ -162,7 +168,8 @@ Every tag has a page of its own. Open it by typing `#` and its name in the comma
   Click a routine to open it beside the page, and a note to open it (**Ctrl**-click and **Alt**-click
   open it in a new tab or to the side); a note's right-click menu has Move to…, Duplicate, Pin,
   Archive, Delete and the rest of a note's menu. Tasks aren't added here: add one with the tag on
-  Tasks;
+  Tasks. When any of the notes has a type (see [Note types](note-types.md)), the notes are listed
+  under each type's name, with the rest last under **Other notes**;
 - **Show in Tasks ›**, at the right of the **Tasks** heading, opens Tasks filtered to the tag;
 - **Show in All notes ›**, at the right of the **Notes** heading, opens All notes filtered to the
   tag, so you can sort the notes, see their folders, or switch to the grid. **Ctrl**-click and
@@ -385,6 +392,13 @@ mode always edit. On the phone, see [Reading a note on the phone](mobile.md#read
   most tags with it.
 - A link to a note that doesn't exist yet is red. Click it to **Write it**: choose a note type or
   **A plain note**, and the note is made in the same folder, ready to write in.
+- **Graph**, under **See also**, says how many notes link to or from this one and how many are two
+  links away. **Show the graph** draws them around the note, the farther ones fainter; click one to
+  read it. The graph stays open as you go from note to note until you choose **Hide the graph**. It
+  shows up to 60 notes, and leaves out notes with no links. On the computer only.
+
+To read a note picked at random, type *random* in the command palette (`Ctrl+K`) and choose
+**Random page**. Journal days and archived notes are left out.
 
 To edit, click **Edit**, press `E`, double-click the text, or press `Ctrl+Shift+E` (which also
 switches back to **Read**). **Back** returns to a page the way you left it, read or being edited.
@@ -410,6 +424,22 @@ for and to link to the notes that matter most.
   have none.
 - On the phone, press and hold the folder in the drawer for **Set home page**, and open the folder in
   **Notes** to see the page over its notes.
+
+### The Hollow guide
+
+This guide is on a shelf of its own at the foot of the Notes tree: **Hollow guide**, folded until
+you click it. Each page opens as a page to read in a tab, the same pages **Help** shows, and they
+come with the version of Hollow you're running.
+
+- A link to another page of the guide opens that page in the same tab, and **Back** returns. Hold
+  `Ctrl` to open it in a new tab, or `Alt` to open it beside.
+- **Copy to my notes** makes the page an ordinary note in **Unfiled**, yours to change. The copy
+  stays as it is when the guide changes. Its links to other guide pages become plain words.
+- **Open in Help** shows the same page in Help, with the list of every page beside it.
+- The guide's pages aren't notes: they don't sync, and searching your notes leaves them out.
+- To put the shelf away, right-click **Hollow guide** and choose **Hide the Hollow guide**. To
+  bring it back, right-click an empty part of the tree and choose **Show the Hollow guide**.
+- On the phone, the shelf is in the drawer's Notes, and a page opens in Help.
 
 ## The editor
 
@@ -634,6 +664,15 @@ the bubble menu. You can also paste a link made with **Copy as wiki link** from 
 you make and links made to the note appear beside the note, under **Links to** and **Linked
 from** (see *Beside the note* below). Link note and Create are not offered in templates or in
 notes you can't edit.
+
+**Linking to a heading.** `[[Note title#A heading]]` opens the note at that heading: the page
+scrolls to it and marks it for a moment. A heading that isn't in the note opens the note at its top.
+
+**Other names for a note.** A note can have **aliases**, other names a link can use. Add a field
+named `aliases` to the note (or `alias`), with the names in a list or separated by commas, such as
+`Ada, The Countess`. A `[[link]]` to any of them opens the note, isn't drawn as missing, and counts
+under **Linked from**. When a note's title is also another note's alias, a link to it goes to the note
+with that title. Notes imported from Obsidian keep their aliases.
 
 **Renaming a linked note.** Links go by a note's name, so when you rename a note, the links to it
 in your other notes change to the new name. This happens once you finish: when you click or tab out

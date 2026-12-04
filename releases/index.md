@@ -3,6 +3,13 @@
 Every version of Hollow, newest first. The version you are running is shown in
 **Settings → About**, and **Help → What's new** shows its notes inside the app.
 
+- [1.0.0-beta.614 — Phone fixes from the usability rerun](1.0.0-beta.614.md)
+- [1.0.0-beta.613 — A note's graph, and Random page](1.0.0-beta.613.md)
+- [1.0.0-beta.612 — An intro for a tag, and its notes by type](1.0.0-beta.612.md)
+- [1.0.0-beta.611 — Contents and the outline go to the heading](1.0.0-beta.611.md)
+- [1.0.0-beta.610 — Aliases, heading links, and a home page for an import](1.0.0-beta.610.md)
+- [1.0.0-beta.609 — The Hollow guide on a shelf in Notes](1.0.0-beta.609.md)
+- [1.0.0-beta.608 — Screen tips on the phone, link previews, and small things](1.0.0-beta.608.md)
 - [1.0.0-beta.607 — Read your notes on the phone](1.0.0-beta.607.md)
 - [1.0.0-beta.606 — Phone fixes from a run on the iPhone simulator](1.0.0-beta.606.md)
 - [1.0.0-beta.605 — Home pages](1.0.0-beta.605.md)

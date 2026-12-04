@@ -1,7 +1,7 @@
 {
   "base": "/hollow-docs/",
   "publicDownloads": false,
-  "version": "1.0.0-beta.607",
+  "version": "1.0.0-beta.614",
   "prerelease": true,
   "guide": [
     {
@@ -110,6 +110,34 @@
     }
   ],
   "releases": [
+    {
+      "text": "1.0.0-beta.614 — Phone fixes from the usability rerun",
+      "link": "/releases/1.0.0-beta.614"
+    },
+    {
+      "text": "1.0.0-beta.613 — A note's graph, and Random page",
+      "link": "/releases/1.0.0-beta.613"
+    },
+    {
+      "text": "1.0.0-beta.612 — An intro for a tag, and its notes by type",
+      "link": "/releases/1.0.0-beta.612"
+    },
+    {
+      "text": "1.0.0-beta.611 — Contents and the outline go to the heading",
+      "link": "/releases/1.0.0-beta.611"
+    },
+    {
+      "text": "1.0.0-beta.610 — Aliases, heading links, and a home page for an import",
+      "link": "/releases/1.0.0-beta.610"
+    },
+    {
+      "text": "1.0.0-beta.609 — The Hollow guide on a shelf in Notes",
+      "link": "/releases/1.0.0-beta.609"
+    },
+    {
+      "text": "1.0.0-beta.608 — Screen tips on the phone, link previews, and small things",
+      "link": "/releases/1.0.0-beta.608"
+    },
     {
       "text": "1.0.0-beta.607 — Read your notes on the phone",
       "link": "/releases/1.0.0-beta.607"

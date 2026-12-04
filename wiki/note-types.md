@@ -79,6 +79,8 @@ with their defaults, and any the note already has under the same names keep thei
   and before its tags: *Fantasy Writing › Lore · Character · #character*.
 - In **All notes**, a typed note has its type beside its title, and **Note type ▾** lists
   the notes of one type.
+- On a tag's page (see [Tag pages](notes.md#tag-pages)), the tag's notes are listed under their
+  types' names.
 - In **Templates**, a note template's second line ends with how many fields it has, such as
   *· 5 fields*: the templates that are note types are the ones with fields.
 - While a note is read (see [Reading a note](notes.md#reading-a-note)), its fields that have a

@@ -67,10 +67,17 @@ pictures and files, and what it will leave out (Obsidian canvases, and files no 
 - Its tags (in the note's properties, or written as `#tag` in the text) become tags. Its other
   properties stay as the note's fields.
 - Links between notes become Hollow's links, and pictures and files the notes show come in with them.
-  A link goes to a note from the same import, even if you imported the same notes before.
+  A link goes to a note from the same import, even if you imported the same notes before. A link to a
+  heading still lands on it. A link to a block (`[[Note#^abc123]]`) links to its note instead, since
+  Hollow has no block links, and the block's `^abc123` mark is taken off the line; Hollow says how many
+  links that was before you import.
+- If the notes have a front page at the top, named `index`, `README`, `Home`, `Start here` or like the
+  vault itself, Hollow offers to make it the new folder's home page. Clear the box to leave the folder
+  without one.
 
 When it's done, **Show folder** shows the new folder in the sidebar, and **Undo import** takes the whole
-import back. After you close Hollow, delete the folder to take it back.
+import back. With a home page, **Open home page** shows the folder and opens the page to read. After
+you close Hollow, delete the folder to take it back.
 
 Notion, Evernote and other apps' exports aren't read yet. Apple Notes has no export of its own: copy a
 note's text into a new note.

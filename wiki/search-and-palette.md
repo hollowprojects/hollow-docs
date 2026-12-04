@@ -95,6 +95,7 @@ with a keyboard shortcut shows it at the right of its row: **Go to Settings** sh
 | Go to Schedule | Schedule |
 | Go to Notes | **All notes**: every note as a table you can sort and filter, with your pinned notes and tags at the top (see [Notes](notes.md#the-front-of-all-notes); a **New note** button while you have no notes). Typing *all notes* or *notes home* finds it too |
 | Find a note… | Turns the box into **Find**, on **Notes and folders** only, as `Ctrl+P` does |
+| Random page | Opens a note picked at random to read, never a journal day or an archived note (see [Reading a note](notes.md#reading-a-note)) |
 | Go to Routines | Tasks, on its **Routines** tab ("habits" finds it too) |
 | Go to Projects | The Projects view: every project and area ("projects" or "areas" finds it too) |
 | Go to History | [History](history.md): every change you made, by day (also found by "review", "recap", "weekly", "activity", "log" or "audit") |
